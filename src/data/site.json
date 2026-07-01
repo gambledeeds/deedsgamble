@@ -19,22 +19,19 @@
       "themeLabel": true
     },
     {
-      "href": "/posts/",
-      "label": "Posts",
-      "primary": true
-    },
-    {
       "href": "/darkroom/",
       "label": "Darkroom",
       "primary": true
     },
     {
       "href": "/about/",
-      "label": "About"
+      "label": "About",
+      "primary": false
     },
     {
       "href": "/contact/",
-      "label": "Contact"
+      "label": "Contact",
+      "primary": false
     }
   ],
   "socials": {
@@ -47,5 +44,6 @@
   },
   "contact": {
     "endpoint": "https://formspree.io/f/your-id"
-  }
+  },
+  "role": ""
 }
